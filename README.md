@@ -28,12 +28,12 @@ PIC16F877A - 8-bit, 40-pin | **Tools:** MPLAB X IDE + XC8 + Proteus 8
 ### 2. LED SWITCH Projects
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
-| 1 | **ON / OFF** | [ONOFF](./LED-SWITCH-Projects/LEDWSWITCH_ONOFF_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_ONOFF.png" width="100"> |
-| 2 | **One By One** | [ONEBYONE](./LED-SWITCH-Projects/LEDWSWITCH_ONEBYONE_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_ONEbyONE.png" width="100"> |
-| 3 | **Inward** | [PATTERN](./LED-SWITCH-Projects/LEDWSWITCH_PATTERN_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_INWARD.png" width="100"> |
-| 4 | **Outward** | [REVERSE-PAT](./LED-SWITCH-Projects/LEDWSWITCH_PATTERNREVERSE_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_OUTWARD.png" width="100"> |
-| 5 | **Reverse** | [REVERSE](./LED-SWITCH-Projects/LEDWSWITCH_REVERSE_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_REVERSE.png" width="100"> |
-| 6 | **Odd / Even** | [ODDEVEN](./LED-SWITCH-Projects/LEDWSWITCH_ODDEVEN_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_ODDEVEN.png" width="100"> |
+| 1 | **ON / OFF** | [ONOFF](./02-LED-SWITCH-Projects/LEDWSWITCH_ONOFF_.c) | <img src="./02-LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_ONOFF.png" width="100"> |
+| 2 | **One By One** | [ONEBYONE](./02-LED-SWITCH-Projects/LEDWSWITCH_ONEBYONE_.c) | <img src="./02-LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_ONEbyONE.png" width="100"> |
+| 3 | **Inward** | [PATTERN](./02-LED-SWITCH-Projects/LEDWSWITCH_PATTERN_.c) | <img src="./02-LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_INWARD.png" width="100"> |
+| 4 | **Outward** | [REVERSE-PAT](./02-LED-SWITCH-Projects/LEDWSWITCH_PATTERNREVERSE_.c) | <img src="./02-LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_OUTWARD.png" width="100"> |
+| 5 | **Reverse** | [REVERSE](./02-LED-SWITCH-Projects/LEDWSWITCH_REVERSE_.c) | <img src="./02-LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_REVERSE.png" width="100"> |
+| 6 | **Odd / Even** | [ODDEVEN](./02-LED-SWITCH-Projects/LEDWSWITCH_ODDEVEN_.c) | <img src="./02-LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_ODDEVEN.png" width="100"> |
 
 ### 3. 7 Segment Projects
 | No | Project | Code | Output |
