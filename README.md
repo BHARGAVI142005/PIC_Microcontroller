@@ -1,1 +1,99 @@
-# PIC_Microcontroller
+#  PIC Microcontroller
+
+###  EMBEDDED SYSTEMS | PIC16F877A
+
+PIC16F877A - 8-bit, 40-pin | **Tools:** MPLAB X IDE + XC8 + Proteus 8
+
+##  How To Run
+
+| Step | Action |
+| :---: | :--- |
+| 1 | Open `.c` in **MPLAB X IDE** |
+| 2 | Select Device: **PIC16F877A** |
+| 3 | Build with **XC8** - Creates `.hex` |
+| 4 | Open **Proteus** - Load `.hex` in PIC |
+| 5 | Run Simulation - See Output |
+
+##  BASIC LEVEL
+
+### 1. GPIO - LED Projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1 | **ON / OFF** | [ONOFF](./01-LED-Projects/LED_ONOFF.c) | <img src="./01-LED-Projects/OUTPUT-screenshots/LED%20GLOWING%20ON%20AND%20OFF%20PATTERN.png" width="100"> |
+| 2 | **One By One** | [ONEBYONE](.01-LED-Projects/LED_ONEBYONE_.c) | <img src="./01-LED-Projects/OUTPUT-screenshots/LED%20GLOWING%20ONE%20BY%20ONE%20PATTERN.png" width="100"> |
+| 3 | **Pattern** | [PATTERN](./01-LED-Projects/LED_PATTERN_.c) | <img src="./01-LED-Projects/OUTPUT-screenshots/LED%20GLOWING%20INWARD%20TO%20OUTWARD%20PATTERN.png" width="100"> |
+| 4 | **Reverse** | [REVERSE](./01-LED-Projects/LED_REVERSE_.c) | <img src="./01-LED-Projects/OUTPUT-screenshots/LED%20GLOWING%20REVERSE%20PATTERN.png" width="100"> |
+| 5 | **Odd / Even** | [ODDEVEN](./01-LED-Projects/LED_ODDEVEN_.c) | <img src="./01-LED-Projects/OUTPUT-screenshots/LED%20GLOWING%20ODD%20AND%20EVEN%20PATTERN.png" width="100"> |
+
+### 2. LED SWITCH Projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1 | **ON / OFF** | [ONOFF](./LED-SWITCH-Projects/LEDWSWITCH_ONOFF_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_ONOFF.png" width="100"> |
+| 2 | **One By One** | [ONEBYONE](./LED-SWITCH-Projects/LEDWSWITCH_ONEBYONE_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_ONEbyONE.png" width="100"> |
+| 3 | **Inward** | [PATTERN](./LED-SWITCH-Projects/LEDWSWITCH_PATTERN_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_INWARD.png" width="100"> |
+| 4 | **Outward** | [REVERSE-PAT](./LED-SWITCH-Projects/LEDWSWITCH_PATTERNREVERSE_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_OUTWARD.png" width="100"> |
+| 5 | **Reverse** | [REVERSE](./LED-SWITCH-Projects/LEDWSWITCH_REVERSE_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_REVERSE.png" width="100"> |
+| 6 | **Odd / Even** | [ODDEVEN](./LED-SWITCH-Projects/LEDWSWITCH_ODDEVEN_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_ODDEVEN.png" width="100"> |
+
+### 3. 7 Segment Projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1 | **0 to 9 - CA** | [0TO9-CA](./7SEGMENT-Projects/7SEGMENT_0TO9COMMONANODE_.c) | <img src="./7SEGMENT-Projects/OUTPUT-screenshot/7SEG_0TO9_CA.png" width="100"> |
+| 2 | **0 to 9 - CC** | [0TO9-CC](./7SEGMENT-Projects/7SEGMENT_0TO9COMMONCATHODE.c) | <img src="./7SEGMENT-Projects/OUTPUT-screenshot/ 7SEG_0TO9_CC.png" width="100"> |
+| 3 | **0 to 99 - CA** | [0TO99-CA](./7SEGMENT-Projects/7SEGMENT_0TO99COMMONANODE.c) | <img src="./7SEGMENT-Projects/OUTPUT-screenshot/ 7SEG_0TO99_CA.png" width="100"> |
+| 4 | **0 to 99 - CC** | [0TO99-CC](./7SEGMENT-Projects/7SEGMENT_0TO99COMMONCATHODE.c) | <img src="./7SEGMENT-Projects/OUTPUT-screenshot/7SEG_0TO99_CC.png" width="100"> |
+| 5 | **9 to 0 - CA** | [9TO0-CA](./7SEGMENT-Projects/7SEGMENT_9TO0_COMMONANODE.c) | <img src="./7SEGMENT-Projects/OUTPUT-screenshot/7SEG_9TO0_CA.png" width="100"> |
+| 6 | **9 to 0 - CC** | [9TO0-CC](./7SEGMENT-Projects/7SEGMENT_9TO0_COMMONCATHODE.c) | <img src="./7SEGMENT-Projects/OUTPUT-screenshot/7SEG_9TO0_CC.png" width="100"> |
+
+### 4. LCD Projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1 | **LCD_STR** | [LCD_STR](./LCD-Projects/LCD_STRING_GIVEN.c) | <img src="./LCD-Projects/OUTPUT-screenshot/LCD_STR.png" width="100"> |
+| 2 | **LCD_STR_2L** | [LCD_STR_2L](./LCD-Projects/LCD_STRING_2LINEGIVEN.c) | <img src="./LCD-Projects/OUTPUT-screenshot/LCD_STR_2L.png" width="100"> |
+| 3 | **LCD_STR_CHAR** | [LCD_STR_CHAR](./LCD-Projects/LCD_STRINGANDCHAR_2LINE.c) | <img src="./LCD-Projects/OUTPUT-screenshot/LCD_STR_CHAR.png" width="100"> |
+| 4 | **LCD_STR_SL** | [LCD_STR_SL](./LCD-Projects/LCD_STRING_SHIFTLEFT.c) | <img src="./LCD-Projects/OUTPUT-screenshot/LCD_STR_SL.png" width="100"> |
+| 5 | **LCD_STR_SR** | [LCD_STR_SR](./LCD-Projects/LCD_STRING_SHIFTRIGHT.c) | <img src="./LCD-Projects/OUTPUT-screenshot/LCD_STR_SR.png" width="100"> |
+
+### 5. KEYPAD Projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1 | **KEYPAD WITH LCD** | [KEYPAD_LCD](./KEYPAD-Projects/KEYPAD_WITH_LCDDISPLAY.c) | <img src="./KEYPAD-Projects/OUTPUT-screenshot/KEYPAD_WITH_LCD.png" width="100"> |
+| 2 | **KEYPAD ALL** | [KEYPAD_ALL](./KEYPAD-Projects/KEYPAD_WITH_LCDDISPLAY_ALL.c) | <img src="./KEYPAD-Projects/OUTPUT-screenshot/KEYPAD_LCD_ALL.png" width="100"> |
+| 3 | **KEYPAD CALCULATOR** | [KEYPAD_CALC](./KEYPAD-Projects/KEYPAD_WITH_LCDDISPLAY_CALCULATOR.c) | <img src="./KEYPAD-Projects/OUTPUT-screenshot/KEYPAD_LCD_CALCULATOR.png" width="100"> |
+
+##  INTERMEDIATE LEVEL
+
+### 6. ADC Projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1 | **ADC** | [ADC](./ADC/ADC.c) | <img src="./ADC/OUTPUT-screenshot/%20ADC.png" width="100"> |
+
+### 7. TIMERS Projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1 | **TIMER 0** | [TIMER0](./TIMERS/TIMER0.c) | <img src="./TIMERS/OUTPUT-screenshot/TIMER_0.png" width="100"> |
+| 2 | **TIMER 1** | [TIMER1](./TIMERS/TIMER1.c) | <img src="./TIMERS/OUTPUT-screenshot/TIMER_1.png" width="100"> |
+| 3 | **TIMER 2** | [TIMER2](./TIMERS/TIMER2.c) | <img src="./TIMERS/OUTPUT-screenshot/TIMER_2.png" width="100"> |
+
+### 8. CCP / PWM Projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1 | **PWM** | [PWM](./CCP/PWM.c) | <img src="./CCP/OUTPUT-screenshot/PWM.png" width="100"> |
+
+## ADVANCED LEVEL
+### 9. UART Projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1 | **UART ASYNC** | [UART_ASYNC](./UART/UART_ASYNC.c) | <img src="./UART/OUTPUT-screenshot/UART-CHAR.png" width="100"> |
+| 2 | **UART ASYNC STRING** | [UART_ASYNC_STRING](./UART/UART_ASYNC_STRING.c) | <img src="./UART/OUTPUT-screenshot/UART-STR.png" width="100"> |
+
+### 10. SPI Projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1 | **SPI CHAR** | [SPI_CHAR](./SPI/SPI_CHAR.c) | <img src="./SPI/OUTPUT-screenshort/SPI_CHAR.png" width="100"> |
+| 2 | **SPI STRING** | [SPI_STRING](./SPI/SPI_STRING.c) | <img src="./SPI/OUTPUT-screenshort/SPI_STR.png" width="100"> |
+
+### 11. I2C Projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1 | **I2C** | [I2C](./I2C/I2C.c) | <img src="./I2C/OUTPUT-screenshot/I2C.png" width="100"> |
