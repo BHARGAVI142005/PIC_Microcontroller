@@ -75,10 +75,13 @@ PIC16F877A - 8-bit, 40-pin | **Tools:** MPLAB X IDE + XC8 + Proteus 8
 | 2 | **TIMER 1** | [TIMER1](./07-TIMERS-Projects/TIMER1.c) | <img src="./07-TIMERS-Projects/OUTPUT-screenshot/TIMER_1.png" width="100"> |
 | 3 | **TIMER 2** | [TIMER2](./07-TIMERS-Projects/TIMER2.c) | <img src="./07-TIMERS-Projects/OUTPUT-screenshot/TIMER_2.png" width="100"> |
 
-### 8. CCP / PWM Projects
+### 8. CCP Projects
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
-| 1 | **PWM** | [PWM](./08-CCP-Projects/PWM.c) | <img src="./08-CCP-Projects/OUTPUT-screenshot/PWM.png" width="100"> |
+| 1 | **CAPTURE RISING EGDE** | [CAPTURE_RISING_EGDE](./08-CCP-Projects/CAPTURE.c) | <img src="./08-CCP-Projects/OUTPUT-screenshot/CAPTURE_RISING_EGDE.png" width="100"> |
+| 2 | **CAPTURE FALLING EDGE** | [CAPTURE_FALLING_EGDE](./08-CCP-Projects/CAPTURE_FALLING_EGDE.c) | <img src="./08-CCP-Projects/OUTPUT-screenshot/CAPTURE_FALLING_EDGE.png" width="100"> |
+| 3 | **COMPARE** | [COMPARE](./08-CCP-Projects/COMPARE.c) | <img src="./08-CCP-Projects/OUTPUT-screenshot/COMPARE.png" width="100"> |
+| 4 | **PWM** | [PWM](./08-CCP-Projects/PWM.c) | <img src="./08-CCP-Projects/OUTPUT-screenshot/PWM.png" width="100"> |
 
 ## ADVANCED LEVEL
 ### 9. UART Projects
