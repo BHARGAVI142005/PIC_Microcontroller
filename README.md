@@ -66,7 +66,7 @@ PIC16F877A - 8-bit, 40-pin | **Tools:** MPLAB X IDE + XC8 + Proteus 8
 ### 6. ADC Projects
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
-| 1 | **ADC** | [ADC](./ADC/ADC.c) | <img src="./ADC/OUTPUT-screenshot/%20ADC.png" width="100"> |
+| 1 | **ADC** | [ADC](./06-ADC-Projects/ADC.c) | <img src="./06-ADC-Projects/OUTPUT-screenshot/%20ADC.c.png" width="100"> |
 
 ### 7. TIMERS Projects
 | No | Project | Code | Output |
