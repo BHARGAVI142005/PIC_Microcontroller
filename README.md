@@ -71,29 +71,29 @@ PIC16F877A - 8-bit, 40-pin | **Tools:** MPLAB X IDE + XC8 + Proteus 8
 ### 7. TIMERS Projects
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
-| 1 | **TIMER 0** | [TIMER0](./TIMERS/TIMER0.c) | <img src="./TIMERS/OUTPUT-screenshot/TIMER_0.png" width="100"> |
-| 2 | **TIMER 1** | [TIMER1](./TIMERS/TIMER1.c) | <img src="./TIMERS/OUTPUT-screenshot/TIMER_1.png" width="100"> |
-| 3 | **TIMER 2** | [TIMER2](./TIMERS/TIMER2.c) | <img src="./TIMERS/OUTPUT-screenshot/TIMER_2.png" width="100"> |
+| 1 | **TIMER 0** | [TIMER0](./07-TIMERS-Projects/TIMER0.c) | <img src="./07-TIMERS-Projects/OUTPUT-screenshot/TIMER_0.png" width="100"> |
+| 2 | **TIMER 1** | [TIMER1](./07-TIMERS-Projects/TIMER1.c) | <img src="./07-TIMERS-Projects/OUTPUT-screenshot/TIMER_1.png" width="100"> |
+| 3 | **TIMER 2** | [TIMER2](./07-TIMERS-Projects/TIMER2.c) | <img src="./07-TIMERS-Projects/OUTPUT-screenshot/TIMER_2.png" width="100"> |
 
 ### 8. CCP / PWM Projects
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
-| 1 | **PWM** | [PWM](./CCP/PWM.c) | <img src="./CCP/OUTPUT-screenshot/PWM.png" width="100"> |
+| 1 | **PWM** | [PWM](./08-CCP-Projects/PWM.c) | <img src="./08-CCP-Projects/OUTPUT-screenshot/PWM.png" width="100"> |
 
 ## ADVANCED LEVEL
 ### 9. UART Projects
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
-| 1 | **UART ASYNC** | [UART_ASYNC](./UART/UART_ASYNC.c) | <img src="./UART/OUTPUT-screenshot/UART-CHAR.png" width="100"> |
-| 2 | **UART ASYNC STRING** | [UART_ASYNC_STRING](./UART/UART_ASYNC_STRING.c) | <img src="./UART/OUTPUT-screenshot/UART-STR.png" width="100"> |
+| 1 | **UART ASYNC** | [UART_ASYNC](./09-UART-Projects/UART_ASYNC.c) | <img src="./09-UART-Projects/OUTPUT-screenshot/UART-CHAR.png" width="100"> |
+| 2 | **UART ASYNC STRING** | [UART_ASYNC_STRING](./09-UART-Projects/UART_ASYNC_STRING.c) | <img src="./09-UART-Projects/OUTPUT-screenshot/UART-STR.png" width="100"> |
 
 ### 10. SPI Projects
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
-| 1 | **SPI CHAR** | [SPI_CHAR](./SPI/SPI_CHAR.c) | <img src="./SPI/OUTPUT-screenshort/SPI_CHAR.png" width="100"> |
-| 2 | **SPI STRING** | [SPI_STRING](./SPI/SPI_STRING.c) | <img src="./SPI/OUTPUT-screenshort/SPI_STR.png" width="100"> |
+| 1 | **SPI CHAR** | [SPI_CHAR](./10-SPI-Projects/SPI_CHAR.c) | <img src="./10-SPI-Projects/OUTPUT-screenshort/SPI_CHAR.png" width="100"> |
+| 2 | **SPI STRING** | [SPI_STRING](./10-SPI-Projects/SPI_STRING.c) | <img src="./10-SPI-Projects/OUTPUT-screenshort/SPI_STR.png" width="100"> |
 
 ### 11. I2C Projects
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
-| 1 | **I2C** | [I2C](./I2C/I2C.c) | <img src="./I2C/OUTPUT-screenshot/I2C.png" width="100"> |
+| 1 | **I2C** | [I2C](./11-I2C-Projects/I2C.c) | <img src="./11-I2C-Projects/OUTPUT-screenshot/I2C.png" width="100"> |
