@@ -48,11 +48,11 @@ PIC16F877A - 8-bit, 40-pin | **Tools:** MPLAB X IDE + XC8 + Proteus 8
 ### 4. LCD Projects
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
-| 1 | **LCD_STR** | [LCD_STR](./LCD-Projects/LCD_STRING_GIVEN.c) | <img src="./LCD-Projects/OUTPUT-screenshot/LCD_STR.png" width="100"> |
-| 2 | **LCD_STR_2L** | [LCD_STR_2L](./LCD-Projects/LCD_STRING_2LINEGIVEN.c) | <img src="./LCD-Projects/OUTPUT-screenshot/LCD_STR_2L.png" width="100"> |
-| 3 | **LCD_STR_CHAR** | [LCD_STR_CHAR](./LCD-Projects/LCD_STRINGANDCHAR_2LINE.c) | <img src="./LCD-Projects/OUTPUT-screenshot/LCD_STR_CHAR.png" width="100"> |
-| 4 | **LCD_STR_SL** | [LCD_STR_SL](./LCD-Projects/LCD_STRING_SHIFTLEFT.c) | <img src="./LCD-Projects/OUTPUT-screenshot/LCD_STR_SL.png" width="100"> |
-| 5 | **LCD_STR_SR** | [LCD_STR_SR](./LCD-Projects/LCD_STRING_SHIFTRIGHT.c) | <img src="./LCD-Projects/OUTPUT-screenshot/LCD_STR_SR.png" width="100"> |
+| 1 | **LCD_STR** | [LCD_STR](./04-LCD-Projects/LCD_STRING_GIVEN.c) | <img src="./04-LCD-Projects/OUTPUT-screenshot/LCD_STR.png" width="100"> |
+| 2 | **LCD_STR_2L** | [LCD_STR_2L](./04-LCD-Projects/LCD_STRING_2LINEGIVEN.c) | <img src="./04-LCD-Projects/OUTPUT-screenshot/LCD_STR_2L.png" width="100"> |
+| 3 | **LCD_STR_CHAR** | [LCD_STR_CHAR](./04-LCD-Projects/LCD_STRINGANDCHAR_2LINE.c) | <img src="./04-LCD-Projects/OUTPUT-screenshot/LCD_STR_CHAR.png" width="100"> |
+| 4 | **LCD_STR_SL** | [LCD_STR_SL](./04-LCD-Projects/LCD_STRING_SHIFTLEFT.c) | <img src="./04-LCD-Projects/OUTPUT-screenshot/LCD_STR_SL.png" width="100"> |
+| 5 | **LCD_STR_SR** | [LCD_STR_SR](./04-LCD-Projects/LCD_STRING_SHIFTRIGHT.c) | <img src="./04-LCD-Projects/OUTPUT-screenshot/LCD_STR_SR.png" width="100"> |
 
 ### 5. KEYPAD Projects
 | No | Project | Code | Output |
