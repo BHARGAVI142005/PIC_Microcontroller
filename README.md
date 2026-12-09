@@ -38,12 +38,12 @@ PIC16F877A - 8-bit, 40-pin | **Tools:** MPLAB X IDE + XC8 + Proteus 8
 ### 3. 7 Segment Projects
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
-| 1 | **0 to 9 - CA** | [0TO9-CA](./7SEGMENT-Projects/7SEGMENT_0TO9COMMONANODE_.c) | <img src="./7SEGMENT-Projects/OUTPUT-screenshot/7SEG_0TO9_CA.png" width="100"> |
-| 2 | **0 to 9 - CC** | [0TO9-CC](./7SEGMENT-Projects/7SEGMENT_0TO9COMMONCATHODE.c) | <img src="./7SEGMENT-Projects/OUTPUT-screenshot/ 7SEG_0TO9_CC.png" width="100"> |
-| 3 | **0 to 99 - CA** | [0TO99-CA](./7SEGMENT-Projects/7SEGMENT_0TO99COMMONANODE.c) | <img src="./7SEGMENT-Projects/OUTPUT-screenshot/ 7SEG_0TO99_CA.png" width="100"> |
-| 4 | **0 to 99 - CC** | [0TO99-CC](./7SEGMENT-Projects/7SEGMENT_0TO99COMMONCATHODE.c) | <img src="./7SEGMENT-Projects/OUTPUT-screenshot/7SEG_0TO99_CC.png" width="100"> |
-| 5 | **9 to 0 - CA** | [9TO0-CA](./7SEGMENT-Projects/7SEGMENT_9TO0_COMMONANODE.c) | <img src="./7SEGMENT-Projects/OUTPUT-screenshot/7SEG_9TO0_CA.png" width="100"> |
-| 6 | **9 to 0 - CC** | [9TO0-CC](./7SEGMENT-Projects/7SEGMENT_9TO0_COMMONCATHODE.c) | <img src="./7SEGMENT-Projects/OUTPUT-screenshot/7SEG_9TO0_CC.png" width="100"> |
+| 1 | **0 to 9 - CA** | [0TO9-CA](./03-7SEGMENT-Projects/7SEGMENT_0TO9COMMONANODE_.c) | <img src="./03-7SEGMENT-Projects/OUTPUT-screenshot/7SEG_0TO9_CA.png" width="100"> |
+| 2 | **0 to 9 - CC** | [0TO9-CC](./03-7SEGMENT-Projects/7SEGMENT_0TO9COMMONCATHODE.c) | <img src="./03-7SEGMENT-Projects/OUTPUT-screenshot/7SEG_0TO9_CC.png" width="100"> |
+| 3 | **0 to 99 - CA** | [0TO99-CA](./03-7SEGMENT-Projects/7SEGMENT_0TO99COMMONANODE.c) | <img src="./03-7SEGMENT-Projects/OUTPUT-screenshot/7SEG_0TO99_CA.png" width="100"> |
+| 4 | **0 to 99 - CC** | [0TO99-CC](./03-7SEGMENT-Projects/7SEGMENT_0TO99COMMONCATHODE.c) | <img src="./03-7SEGMENT-Projects/OUTPUT-screenshot/7SEG_0TO99_CC.png" width="100"> |
+| 5 | **9 to 0 - CA** | [9TO0-CA](./03-7SEGMENT-Projects/7SEGMENT_9TO0_COMMONANODE.c) | <img src="./03-7SEGMENT-Projects/OUTPUT-screenshot/7SEG_9TO0_CA.png" width="100"> |
+| 6 | **9 to 0 - CC** | [9TO0-CC](./03-7SEGMENT-Projects/7SEGMENT_9TO0_COMMONCATHODE.c) | <img src="./03-7SEGMENT-Projects/OUTPUT-screenshot/7SEG_9TO0_CC.png" width="100"> |
 
 ### 4. LCD Projects
 | No | Project | Code | Output |
