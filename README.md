@@ -57,9 +57,9 @@ PIC16F877A - 8-bit, 40-pin | **Tools:** MPLAB X IDE + XC8 + Proteus 8
 ### 5. KEYPAD Projects
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
-| 1 | **KEYPAD WITH LCD** | [KEYPAD_LCD](./KEYPAD-Projects/KEYPAD_WITH_LCDDISPLAY.c) | <img src="./KEYPAD-Projects/OUTPUT-screenshot/KEYPAD_WITH_LCD.png" width="100"> |
-| 2 | **KEYPAD ALL** | [KEYPAD_ALL](./KEYPAD-Projects/KEYPAD_WITH_LCDDISPLAY_ALL.c) | <img src="./KEYPAD-Projects/OUTPUT-screenshot/KEYPAD_LCD_ALL.png" width="100"> |
-| 3 | **KEYPAD CALCULATOR** | [KEYPAD_CALC](./KEYPAD-Projects/KEYPAD_WITH_LCDDISPLAY_CALCULATOR.c) | <img src="./KEYPAD-Projects/OUTPUT-screenshot/KEYPAD_LCD_CALCULATOR.png" width="100"> |
+| 1 | **KEYPAD WITH LCD** | [KEYPAD_LCD](./05-KEYPAD-Projects/KEYPAD_WITH_LCDDISPLAY.c) | <img src="./05-KEYPAD-Projects/OUTPUT-screenshot/KEYPAD_WITH_LCD.png" width="100"> |
+| 2 | **KEYPAD ALL** | [KEYPAD_ALL](./05-KEYPAD-Projects/KEYPAD_WITH_LCDDISPLAY_ALL.c) | <img src="./05-KEYPAD-Projects/OUTPUT-screenshot/KEYPAD_LCD_ALL.png" width="100"> |
+| 3 | **KEYPAD CALCULATOR** | [KEYPAD_CALC](./05-KEYPAD-Projects/KEYPAD_WITH_LCDDISPLAY_CALCULATOR.c) | <img src="./05-KEYPAD-Projects/OUTPUT-screenshot/KEYPAD_LCD_CALCULATOR.png" width="100"> |
 
 ##  INTERMEDIATE LEVEL
 
