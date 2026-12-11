@@ -100,3 +100,9 @@ PIC16F877A - 8-bit, 40-pin | **Tools:** MPLAB X IDE + XC8 + Proteus 8
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
 | 1 | **I2C** | [I2C](./11-I2C-Projects/I2C.c) | <img src="./11-I2C-Projects/OUTPUT-screenshot/I2C.png" width="100"> |
+
+### 12. Mini-projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1A | **I2C_MASTER_SLAVE** | [I2C-MASTER](./12-Mini-projects/I2C-MASTER.c) | <img src="./12-Mini-projects/OUTPUT-screenshot/I2C_MASTER_SLAVE.png" width="100"> |
+| 1B | **I2C_MASTER_SLAVE** | [I2C-SLAVE](./12-Mini-projects/I2C-SLAVE.c) | <img src="./12-Mini-projects/OUTPUT-screenshot/I2C_MASTER_SLAVE.png" width="100"> |
